@@ -11,7 +11,7 @@
   document.querySelector('[data-nav="lessons"]')?.classList.add("active");
   function library() {
     const completed = TempoProfile.progress().lessonsCompleted || [];
-    $("lesson-progress").textContent =
+    $("lesso=n-progress").textContent =
       `${lessons.filter((l) => completed.includes(l.id)).length} / ${lessons.length} completed`;
     $("lesson-library").replaceChildren();
     lessons.forEach((l, i) => {

@@ -1,9 +1,10 @@
 # Open TempoChess
 
 1. Extract the complete project ZIP and open the folder containing `landing.html`.
-2. Open `landing.html` in a modern browser, then create or choose a local profile.
-3. From Home, choose Play, Puzzles, Openings, Notebook, Progress or Learn.
-4. Expand **Board & sound** to enable move sounds, adjust the volume or choose a high-contrast board.
+2. Use localhost or HTTPS when possible. Web Crypto and browser storage can be restricted for directly opened `file:` pages.
+3. Open `landing.html`, choose **Get started**, and create a player account. Existing accounts use **Log in**.
+4. From Home, choose Play, Puzzles, Openings, Notebook, Progress or Learn.
+5. The administrator uses the same Login page and is routed separately to `admin.html`.
 
 ## Explore the features
 
@@ -17,6 +18,6 @@
 
 Keep `css/`, `js/` and `assets/` beside the HTML pages. No installation, backend or build step is required.
 
-Profiles and progress are saved in your browser. Use the same browser and project location to retain access to them; storage for directly opened HTML files varies between browsers. Clearing browser data or deleting a profile removes its saved progress. Local profiles do not sync across devices.
+Accounts, password hashes, sessions and progress are saved in your browser. Use the same browser and origin to retain access. Older passwordless profiles can be linked once during sign-up; see [ADMIN-GUIDE.md](ADMIN-GUIDE.md). Local data does not sync across devices, and browser-side authentication is not secure public-site authentication.
 
 Read [README.md](README.md) for the full feature guide, setup details and manual testing checklist.

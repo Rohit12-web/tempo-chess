@@ -137,12 +137,12 @@
   accent-color: var(--accent);
 }
 :root[data-board-contrast="high"] {
-  --light-square: #f2f2e9;
-  --dark-square: #49617b;
+  --light-square: #e4eae4;
+  --dark-square: #718d89;
 }
 :root[data-theme="dark"][data-board-contrast="high"] {
-  --light-square: #d9e2eb;
-  --dark-square: #243e56;
+  --light-square: #a3b4a2;
+  --dark-square: #456358;
 }
 [data-board-contrast="high"] .piece.white {
   color: #fff;
